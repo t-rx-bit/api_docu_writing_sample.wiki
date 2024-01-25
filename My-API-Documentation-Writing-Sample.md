@@ -41,9 +41,12 @@ End-point for this:
 
 `{{baseUrl}}/v1/balance`
 
-Responses will return standard codes.
+#### Responses will return standard codes.
 
 Response Code `200 OK`:
+
 `{ "object": "balance", "available": [ { "amount": 0, "currency": "eur", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "eur", "source_types": { "card": 0 } } ] }`
 
 
+#### Parameters
+parameter 1 -  use it when .... ; type; optional/mandatory; evtl. prefixed values; example ...
