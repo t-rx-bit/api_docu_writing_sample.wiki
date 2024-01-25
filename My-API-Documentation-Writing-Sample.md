@@ -32,4 +32,10 @@ What you can do with the Stripe API
 - create files
 ...
 
+### Balance
+You can use the balance request to find out the available amount on a credit card.
+
+GET operation is possible for this request only.
+End-point for this:
+`**`{{baseUrl}}/v1/balance`**`
 
