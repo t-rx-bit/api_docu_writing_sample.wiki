@@ -41,12 +41,26 @@ End-point for this:
 
 `{{baseUrl}}/v1/balance`
 
-#### Responses will return standard codes.
+Responses will return standard codes.
 
-Response Code `200 OK`:
+#### Response Code `200 OK`:
 
 `{ "object": "balance", "available": [ { "amount": 0, "currency": "eur", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "eur", "source_types": { "card": 0 } } ] }`
 
 
 #### Parameters
 parameter 1 -  use it when .... ; type; optional/mandatory; evtl. prefixed values; example ...
+
+#### Responce code `400 Bad Request`
+ Example:
+
+`{`
+    `"error": {`
+        `"code": "parameter_unknown",`
+        `"doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",`
+        `"message": "Received unknown parameter: parameter 1",`
+        `"param": "parameter 1",`
+        `"request_log_url": "https://dashboard.stripe.com/test/logs/req_HvSO3MK2hQd3hO?t=1706178320",`
+        `"type": "invalid_request_error"`
+    `}`
+`}`
